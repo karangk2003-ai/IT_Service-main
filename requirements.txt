@@ -1,0 +1,8 @@
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+langchain==0.1.13
+langchain-community==0.0.29
+langgraph==0.0.31
+chromadb==0.4.24
+pytest==8.1.1
+python-dotenv==1.0.1
